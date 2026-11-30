@@ -510,7 +510,7 @@
             "open_issues": 83,
             "owner": "risechain",
             "repo": "pevm",
-            "stars": 356,
+            "stars": 355,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:06.495Z"
@@ -710,7 +710,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:12:39.868Z",
+    "last_updated": "2026-11-30T21:42:17.306Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Reth-related resources",
