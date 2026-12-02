@@ -479,7 +479,7 @@
             "open_issues": 92,
             "owner": "flashbots",
             "repo": "mev-boost",
-            "stars": 1452,
+            "stars": 1453,
             "topics": [
               "ethereum",
               "mev",
@@ -710,7 +710,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:42:17.306Z",
+    "last_updated": "2026-12-02T06:11:58.586Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Reth-related resources",
