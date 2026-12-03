@@ -696,8 +696,8 @@
             "id": 897536804,
             "language": "Rust",
             "license": null,
-            "last_commit": "2026-11-27T14:15:20Z",
-            "open_issues": 13,
+            "last_commit": "2026-12-02T07:37:34Z",
+            "open_issues": 12,
             "owner": "axiom-crypto",
             "repo": "openvm-eth",
             "stars": 17,
@@ -710,7 +710,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:11:58.586Z",
+    "last_updated": "2026-12-03T10:43:31.193Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Reth-related resources",
