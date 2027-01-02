@@ -154,7 +154,7 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2025-07-26T10:51:30Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "dexloom",
             "repo": "loom",
             "stars": 329,
@@ -174,11 +174,11 @@
             "id": 819878351,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-20T19:05:59Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-24T21:00:23Z",
+            "open_issues": 12,
             "owner": "paradigmxyz",
             "repo": "reth-exex-examples",
-            "stars": 167,
+            "stars": 166,
             "topics": [
               "blockchain",
               "ethereum",
@@ -475,11 +475,11 @@
             "id": 429165235,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-14T23:16:53Z",
-            "open_issues": 92,
-            "owner": "flashbots",
+            "last_commit": "2026-12-31T22:46:18Z",
+            "open_issues": 93,
+            "owner": "PBS-Foundation",
             "repo": "mev-boost",
-            "stars": 1453,
+            "stars": 1459,
             "topics": [
               "ethereum",
               "mev",
@@ -507,10 +507,10 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-02T11:15:21Z",
-            "open_issues": 83,
+            "open_issues": 85,
             "owner": "risechain",
             "repo": "pevm",
-            "stars": 355,
+            "stars": 357,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:06.495Z"
@@ -527,11 +527,11 @@
             "id": 858286460,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-10T11:15:19Z",
-            "open_issues": 51,
+            "last_commit": "2027-01-02T01:00:12Z",
+            "open_issues": 67,
             "owner": "SeismicSystems",
             "repo": "seismic-reth",
-            "stars": 144,
+            "stars": 143,
             "topics": [
               "cryptocurrency",
               "encryption",
@@ -575,7 +575,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-08-18T14:38:57Z",
-            "open_issues": 8,
+            "open_issues": 9,
             "owner": "Galxe",
             "repo": "grevm",
             "stars": 38,
@@ -679,7 +679,7 @@
             "open_issues": 8,
             "owner": "ultrasoundmoney",
             "repo": "reth-payload-validator",
-            "stars": 43,
+            "stars": 42,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:06.495Z"
@@ -696,11 +696,11 @@
             "id": 897536804,
             "language": "Rust",
             "license": null,
-            "last_commit": "2026-12-02T07:37:34Z",
+            "last_commit": "2026-12-16T08:45:02Z",
             "open_issues": 12,
             "owner": "axiom-crypto",
             "repo": "openvm-eth",
-            "stars": 17,
+            "stars": 18,
             "topics": []
           },
           "first_seen": "2026-08-28T20:26:06.495Z"
@@ -710,7 +710,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T10:43:31.193Z",
+    "last_updated": "2027-01-02T15:52:24.914Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Reth-related resources",
